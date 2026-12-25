@@ -72,3 +72,6 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Large third-party environment assets
+Content/Scene_UnfinishedBuilding/
